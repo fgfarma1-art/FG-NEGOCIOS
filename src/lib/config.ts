@@ -25,7 +25,7 @@ export const STORE = {
     cnpj: "40.047.636/0001-03",
     razaoSocial: "FG FARMA LTDA",
     afe: "Preencher nº AFE/ANVISA",
-    licencaSanitaria: "Preencher nº licença sanitária",
+    licencaSanitaria: "CMVS 355030801-477-012192-1-9",
     farmaceutico: "Gabriel Belangero Giraldes",
     crf: "CRF-SP 50271",
   },
