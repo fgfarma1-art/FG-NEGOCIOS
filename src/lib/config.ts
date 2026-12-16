@@ -22,12 +22,12 @@ export const STORE = {
   ],
   // OBRIGATÓRIO exibir (RDC ANVISA 44/2009). Preencha com os dados reais.
   legal: {
-    cnpj: "00.000.000/0001-00",
-    razaoSocial: "Preencher razão social",
+    cnpj: "40.047.636/0001-03",
+    razaoSocial: "FG FARMA LTDA",
     afe: "Preencher nº AFE/ANVISA",
     licencaSanitaria: "Preencher nº licença sanitária",
-    farmaceutico: "Preencher nome do farmacêutico responsável",
-    crf: "CRF-SP 00000",
+    farmaceutico: "Gabriel Belangero Giraldes",
+    crf: "CRF-SP 50271",
   },
   social: { instagram: "", facebook: "" },
   deliveryEtaMin: "30–60 min",
