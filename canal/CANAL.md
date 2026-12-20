@@ -11,3 +11,7 @@
 - **Regras fixas:** gag nos 2 primeiros segundos; sem fala; música e efeitos só próprios/licenciados; nenhum personagem de terceiros.
 - **Idiomas de metadados:** pt-BR, en, es.
 - **Meta dos 90 dias:** 10 Shorts → 4–5/semana → 1º episódio → 1ª compilação.
+
+## Decisões do dono (2026-12-20)
+- **Nome do canal:** Miau & Bolt.
+- **Público:** NÃO marcar como "feito para crianças". O YouTube pode reclassificar por conta própria; acompanhar avisos no Studio.
