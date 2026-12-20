@@ -31,7 +31,7 @@ export default function Footer() {
       </div>
       <div className="wrap legal">
         <p>
-          {l.razaoSocial} · CNPJ {l.cnpj} · AFE/ANVISA {l.afe} · Licença sanitária {l.licencaSanitaria}<br />
+          {l.razaoSocial} · CNPJ {l.cnpj} {!/preencher/i.test(l.afe) && <>· AFE/ANVISA {l.afe} </>}· Licença sanitária {l.licencaSanitaria}<br />
           Farmacêutico(a) responsável: {l.farmaceutico} · {l.crf}
         </p>
         <p><strong>AO PERSISTIREM OS SINTOMAS, O MÉDICO DEVERÁ SER CONSULTADO.</strong> Medicamentos podem causar efeitos indesejados; leia a bula. Medicamentos controlados e com retenção de receita não são vendidos pelo site. Preços e estoque sujeitos a alteração.</p>

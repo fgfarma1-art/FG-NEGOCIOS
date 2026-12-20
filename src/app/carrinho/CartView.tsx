@@ -1,11 +1,14 @@
 "use client";
 import Link from "next/link";
+import { useEffect } from "react";
 import { useCart } from "@/components/CartProvider";
 import ProductImage from "@/components/ProductImage";
 import { STORE, brl } from "@/lib/config";
 
 export default function CartView() {
-  const { items, subtotal, setQty, ready } = useCart();
+  const { items, subtotal, setQty, ready, refresh } = useCart();
+  useEffect(() => { if (ready) refresh(); // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready]);
   if (!ready) return <p>Carregando…</p>;
   if (!items.length) return <div className="empty"><p>Seu carrinho está vazio.</p><Link className="btn btn-primary btn-lg" href="/">Ver produtos</Link></div>;
   const missing = Math.max(0, STORE.freeDeliveryFrom - subtotal);

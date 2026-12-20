@@ -1,6 +1,7 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import ProductCard from "@/components/ProductCard";
+import SortGrid from "@/components/SortGrid";
 import JsonLd from "@/components/JsonLd";
 import { getProducts } from "@/lib/catalog";
 import { CATEGORIES, catBySlug } from "@/lib/categories";
@@ -33,10 +34,10 @@ export default async function Category({ params }: { params: Promise<{ slug: str
   };
   return (
     <div className="wrap section">
-      <nav aria-label="Você está em" className="crumbs"><a href="/">Início</a> / <span>{c.name}</span></nav>
+      <nav aria-label="Você está em" className="crumbs"><Link href="/">Início</Link> / <span>{c.name}</span></nav>
       <h1>{c.name}</h1>
       <p className="lead">{c.seo}. Entrega no Arthur Alvim e retirada na loja.</p>
-      {list.length ? <div className="grid">{list.map((p, i) => <ProductCard key={p.id} p={p} priority={i < 4} />)}</div> : <p>Em breve novos produtos nesta categoria.</p>}
+      {list.length ? <SortGrid products={list} /> : <p>Em breve novos produtos nesta categoria.</p>}
       <JsonLd data={crumbs} />
     </div>
   );

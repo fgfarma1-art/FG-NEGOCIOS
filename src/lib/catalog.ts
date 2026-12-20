@@ -32,7 +32,7 @@ export async function getProduct(slug: string) {
   return p;
 }
 
-export const inStock = (p: Product) => !p.restricted && p.stock > 0;
+export { inStock } from "./stock";
 
 export function search(all: Product[], q: string) {
   const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import ProductImage from "@/components/ProductImage";
@@ -50,7 +51,7 @@ export default async function ProductPage({ params }: P) {
   };
   return (
     <div className="wrap section">
-      <nav aria-label="Você está em" className="crumbs"><a href="/">Início</a> / {c && <><a href={`/categoria/${c.slug}`}>{c.name}</a> / </>}<span>{p.name}</span></nav>
+      <nav aria-label="Você está em" className="crumbs"><Link href="/">Início</Link> / {c && <><Link href={`/categoria/${c.slug}`}>{c.name}</Link> / </>}<span>{p.name}</span></nav>
       <div className="pdp">
         <div className="pdp-img"><ProductImage src={p.image} name={p.name} category={p.category} size={600} priority /></div>
         <div>

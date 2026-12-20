@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useCart } from "@/components/CartProvider";
 import { DELIVERY_ZONES, STORE, brl } from "@/lib/config";
 
@@ -10,7 +10,9 @@ const maskCpf = (v: string) => v.replace(/\D/g, "").slice(0, 11).replace(/(\d{3}
 const maskCep = (v: string) => v.replace(/\D/g, "").slice(0, 8).replace(/(\d{5})(\d)/, "$1-$2");
 
 export default function CheckoutForm() {
-  const { items, subtotal, clear, ready } = useCart();
+  const { items, subtotal, clear, ready, refresh } = useCart();
+  useEffect(() => { if (ready) refresh(); // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready]);
   const router = useRouter();
   const [mode, setMode] = useState<"delivery" | "pickup">("delivery");
   const [zone, setZone] = useState(DELIVERY_ZONES[0].name);

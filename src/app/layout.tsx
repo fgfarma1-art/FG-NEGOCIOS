@@ -4,6 +4,7 @@ import CartProvider from "@/components/CartProvider";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import StickyCartBar from "@/components/StickyCartBar";
 import JsonLd from "@/components/JsonLd";
 import { STORE } from "@/lib/config";
 
@@ -63,6 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="conteudo">{children}</main>
           <Footer />
           <WhatsAppFloat />
+          <StickyCartBar />
         </CartProvider>
         <JsonLd data={org} />
         <JsonLd data={site} />
